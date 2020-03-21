@@ -6,8 +6,24 @@ In generale, il **risultato** dell’esecuzione di una Servlet **è** una _**pag
 
 ## _Come funziona la Servlet?_
 La _**Servlet**_ funziona in questa maniera:
-* Un **client** invia una richiesta (_request_) per una Servlet ad un web application server;
-* Se si tratta della prima richiesta, il server _istanzia_ e carica la Servlet in questione avviando un **thread** che gestisca la comunicazione con la stessa Servlet. Nel caso, invece, in cui la Servlet sia già stata caricata in precedenza allora verrà creato un ulteriore _thread_ che sarà associato al nuovo client;
-* Il server invia alla Servlet la richiesta che gli è arrivata dal client;
-* La Servlet **costruisce** ed **imposta** la risposta (_response_) e la **inoltra** al server;
-* Infine il server invia la risposta al client.
+1. Un _client_ **invia** una richiesta (_request_) per una Servlet ad un Web Application Server;
+2. Se si tratta di una prima richiesta, allora il server _istanzia_ e **carica** la Servlet;
+3. Si attiva un **thread** che gestisce la comunicazione tra il _client_ e la _Servlet_;
+4. Il server **invia** alla Servlet la _richiesta_ che gli è arrivata dal _client_;
+5. La Servlet costruisce e imposta la risposta (_response_) e la **inoltra** al _server_;
+6. Il server **invia** la **risposta** al _client_.
+
+## _HTTPServletRequest_
+Un oggetto **HttpServletRequest** estende **ServletRequest**, viene passato da _service()_ e contiene la richiesta del client: permette di ottenere i parametri inviati dal client, il riferimento alla sessione utente e il flusso dei dati inviati dal client oltre che riconoscere l’utente autenticato.
+I metodi più utilizzati su questi oggetti sono:
+* **getRequestURI()**, che restituisce l’_URI_ richiesto;
+* **getMethod()**, che fornisce il metodo _HTTP_ utilizzato per ri-inoltrare la richiesta;
+* **getParameter(String)**, che consente di accedere per nome ai parametri contenuti nella query
+string del client;
+* **getInputStream()** e **getReader()**, che permettono di creare gli stream di input e la possibilità quindi di ricevere i dati della richiesta _HTTP_.
+
+## _HTTPServletRequest_
+Un oggetto **HttpServletResponse** estende **ServletResponse**, viene passato da _service()_ e contiene la risposta per il client: permette di inviare dati al client in formato HTML oppure come flusso binario, di inviare codici di errore e codici di controllo nell’intestazione della response HTTP per controllare il comportamento del browser.
+I metodi per creare gli stream di output sono:
+* **getOutputStream()**, che serve per l’invio di dati in forma binaria;
+* **getWriter()**, che serve per l’invio attraverso il canale _System.out_.
