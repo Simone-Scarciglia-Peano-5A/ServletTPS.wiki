@@ -1,8 +1,8 @@
 # SERVLET
 ## _Cosa sono le Servlet?_
-La _**Servlet**_ è un particolare programma, scritto in **Java**, avente lo scopo di estendere le funzionalità del server web. Quando il server web riceve una richiesta che fa riferimento a una Servlet, **invoca** l’esecuzione di un metodo particolare della Servlet stessa con lo scopo di _**soddisfare la richiesta**_. 
+La _**Servlet**_ è un particolare programma, scritto in **Java**, avente lo scopo di **estendere** le funzionalità del server web. Quando il server web riceve una richiesta che fa riferimento a una Servlet, **invoca** l’esecuzione di un metodo particolare della Servlet stessa con lo scopo di _**soddisfare la richiesta**_. 
 
-In generale, il **risultato** dell’esecuzione di una Servlet **è** una _**pagina web**_, costruita dinamicamente, che viene restituita al browser. Le Servlet consentono di trattare i dati acquisiti tramite i form HTML e possono essere utilizzate per accedere ai database condivisi che si trovano sul server.
+In generale, il **risultato** dell’esecuzione di una Servlet **è** una _**pagina web**_, costruita dinamicamente, che viene restituita al browser. Le Servlet consentono di trattare i dati acquisiti tramite i form _HTML_ e possono essere utilizzate per **accedere** ai **database** **condivisi** che si **trovano sul server**.
 
 ## _Come funziona la Servlet?_
 La _**Servlet**_ funziona in questa maniera:
