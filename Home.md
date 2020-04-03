@@ -22,7 +22,7 @@ I metodi più utilizzati su questi oggetti sono:
 string del client;
 * **getInputStream()** e **getReader()**, che permettono di creare gli stream di input e la possibilità quindi di ricevere i dati della richiesta _HTTP_.
 
-## _HTTPServletRequest_
+## _HTTPServletResponse_
 Un oggetto **HttpServletResponse** estende **ServletResponse**, viene passato da _service()_ e contiene la risposta per il client: permette di inviare dati al client in formato HTML oppure come flusso binario, di inviare codici di errore e codici di controllo nell’intestazione della response HTTP per controllare il comportamento del browser.
 I metodi per creare gli stream di output sono:
 * **getOutputStream()**, che serve per l’invio di dati in forma binaria;
